@@ -1,0 +1,122 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family: sans-serif,'Poppins';
+}
+body {
+    background-color: #222;
+}
+.card{
+    background:linear-gradient(135deg,#00feba,#5b548a);
+    width:400px;
+    padding:20px;
+    border-radius: 10px;
+    margin:auto;
+    margin-top: 100px;
+}
+.search{
+    display:flex;
+    width: 100%;
+}
+.search input{
+border-radius:20px;
+outline:0;
+border:none;
+height:30px;
+width:100%;
+padding: 10px;
+}
+.search button{
+    border-radius:20px;
+    height: 30px;
+    width: 30px;
+    margin-left: 10px;
+}
+.search img{
+    border-radius:20px;
+    height: 30px;
+    width: 30px;
+    margin-top: -2px;
+    margin-left: -2px;
+}
+.sun{
+    margin:auto;
+    width:100%;
+}
+.sun img{
+    width:150px;
+    height:150px;
+    margin-top: 20px;
+    margin-left:100px;
+}
+.temp{
+    width:100%;
+    height: 60px;
+}
+.temp p{
+    margin-left:80px;
+    font-size: 90px;
+    font-weight: 500px;
+    color: white;
+    margin-top: 10px;
+}
+.city{
+    width:100%;
+    margin-top: 80px;
+    height: 60px;
+}
+.city p{
+    margin-left:50px;
+    font-size: 40px;
+    font-weight: 500px;
+    color: white;
+    margin-bottom: 10px;
+}
+.both{
+    width: 100%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.humid img{
+    width:50px;
+    height:50px;
+    border-radius: 10px;
+    margin-left: 20px;
+}
+.humid p,h2{
+    color:white;
+}
+.wind img{
+    width:50px;
+    height:50px;
+    border-radius: 10px;
+}
+.wind p,h2{
+    color:white;
+}
+.wind h2{
+    margin-left: 60px;
+    margin-top: -40px;
+}
+.humid h2{
+    margin-left: 80px;
+    margin-top: -40px;
+}
+.wind p{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.humid p{
+    margin-top: 20px;
+    margin-left: 20px;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+
+

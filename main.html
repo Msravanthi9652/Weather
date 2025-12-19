@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name=""viewport
+ content ="width=device-width,intial-scale=1.0">
+         <title>WEATHER</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="card">
+            <div class="search">
+                <input type="text" name="search input" placeholder="enter city name" />
+                <button><img src="ser.webp"/></button>
+            </div>
+            <div class="sun">
+                <img src="sun.png"/>
+            </div>
+            <div class="temp">
+                <p>23°C</p>
+            </div>
+            <div class="city">
+                <p >BENGALURU</p>
+            </div>'
+            <div class="both">
+                <div class="humid">
+                    <img src="humidity.webp"/>
+                    <h2>98%</h2>
+                    <p>Humidity</p>
+                </div>
+                <div class="wind">
+                    <img src="wind.png"/>
+                    <h2>56 Km/hr</h2>
+                    <p>Wind Speed</p>
+                </div>
+            </div>
+
+        </div>
+        <script >
+            const apiKey="cb5ed913d4919c4dcf7743f01150370d"
+            const apiURL="https://api.openweathermap.org/data/2.5/weather?units=metric&q=";
+            const searc=document.querySelector(".search input");
+            const searbtn=document.querySelector(".search button");
+            const weathericon=document.querySelector(".sun img");
+            async function chechweather(city) {
+                const response=await fetch(apiURL+city+`&appid=${apiKey}`);
+                var data=await response.json();
+                console.log(data);
+                document.querySelector(".city p").innerHTML=data.name;
+                document.querySelector(".temp p").innerHTML=Math.round(data.main.temp)+"°C";
+                document.querySelector(".humid h2").innerHTML=data.main.humidity+"%";
+                document.querySelector(".wind h2").innerHTML=data.wind.speed+" Km/hr";
+                
+            if(data.weather[0].main=="Clouds"){
+                weathericon.src="clouds.webp";
+            }
+            else if(data.weather[0].main=="Mist"){
+                weathericon.src="mist.webp";
+            }
+            else if(data.weather[0].main=="Drizzle"){
+                weathericon.src="drizzle.webp";
+            }
+            else if(data.weather[0].main=="Clear"){
+                weathericon.src="clear.webp";
+            }
+            else if(data.weather[0].main=="Rain"){
+                weathericon.src="rain.webp";
+            }
+        }
+        searbtn.addEventListener("click" ,()=> chechweather(searc.value));
+        </script>
+    </body>
+</html>
